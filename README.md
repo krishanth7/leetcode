@@ -138,4 +138,12 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/krishanth7/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/krishanth7/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
