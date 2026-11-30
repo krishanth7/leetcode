@@ -12,6 +12,7 @@
 | [0016-3sum-closest](https://github.com/krishanth7/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/krishanth7/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [0012-integer-to-roman](https://github.com/krishanth7/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/krishanth7/leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishanth7/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
 | ------- |
@@ -132,4 +134,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/krishanth7/leetcode/tree/master/0023-merge-k-sorted-lists) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
