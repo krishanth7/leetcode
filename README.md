@@ -14,6 +14,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/krishanth7/leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/krishanth7/leetcode/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0324-wiggle-sort-ii](https://github.com/krishanth7/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -79,6 +80,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/krishanth7/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
