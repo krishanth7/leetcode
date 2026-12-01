@@ -20,6 +20,7 @@
 | [0037-sudoku-solver](https://github.com/krishanth7/leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/krishanth7/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/krishanth7/leetcode/tree/master/0040-combination-sum-ii) |
+| [0041-first-missing-positive](https://github.com/krishanth7/leetcode/tree/master/0041-first-missing-positive) |
 | [0324-wiggle-sort-ii](https://github.com/krishanth7/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -32,6 +33,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/krishanth7/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/krishanth7/leetcode/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/krishanth7/leetcode/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/krishanth7/leetcode/tree/master/0041-first-missing-positive) |
 | [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
