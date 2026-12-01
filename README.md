@@ -16,6 +16,7 @@
 | [0031-next-permutation](https://github.com/krishanth7/leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/krishanth7/leetcode/tree/master/0035-search-insert-position) |
 | [0324-wiggle-sort-ii](https://github.com/krishanth7/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/krishanth7/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -83,6 +84,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/krishanth7/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/krishanth7/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/krishanth7/leetcode/tree/master/0035-search-insert-position) |
 | [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
