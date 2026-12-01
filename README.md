@@ -39,6 +39,7 @@
 | [0009-palindrome-number](https://github.com/krishanth7/leetcode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/krishanth7/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/krishanth7/leetcode/tree/master/0013-roman-to-integer) |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
 ## Recursion
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/krishanth7/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -146,4 +148,28 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/krishanth7/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/krishanth7/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
